@@ -1,0 +1,22 @@
+#python
+__pycache__/
+*.py[cod]
+
+#Virtualenv
+venv/
+env/
+
+#database
+db.sqlite3
+
+#environment variables
+.env
+
+#vscode
+.vscode/
+
+#media
+media/
+
+#static files
+staticfiles/
